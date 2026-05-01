@@ -1,18 +1,15 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Sembunyikan semua file jeroan kode
+index.html
+style.css
+script.js
+lagu.mp3
+*.gif
 
-# Other files and folders
-.settings/
+# Jangan sembunyikan file ini (biar Erika bisa baca)
+!README.md
+!LICENSE
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Sembunyikan folder sistem atau log jika ada
+.DS_Store
+node_modules/
+.env
